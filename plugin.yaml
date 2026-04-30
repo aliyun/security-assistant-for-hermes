@@ -1,0 +1,17 @@
+name: security-assistant-for-hermes
+version: 1.0.0
+description: Agent security protection — tool call interception and LLM monitoring via APS
+author: security-team
+requires_env:
+  - name: INSTALL_KEY
+    description: "Install key for Agent Protection Server registration"
+    url: "https://your-aps-admin-console.example.com"
+    secret: true
+provides_hooks:
+  - pre_tool_call
+  - post_tool_call
+  - pre_api_request
+  - post_api_request
+  - pre_llm_call
+  - on_session_start
+  - on_session_end
